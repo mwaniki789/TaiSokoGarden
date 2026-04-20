@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SpeechToText"
+    android:orientation="vertical"
+    android:background="@color/black">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tv_speech"
+        android:text="Your speech will appear here"
+        android:layout_margin="20dp"
+        android:textSize="20sp"
+        android:textColor="@color/white"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tap_speak_btn"
+        android:text="Tap to Speak"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:backgroundTint="@color/green"
+        android:layout_marginStart="65dp"
+        android:layout_marginEnd="65dp"/>
+
+</LinearLayout>
